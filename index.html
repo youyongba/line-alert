@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>线警 - 币安 K 线警报系统</title>
+    <meta name="description" content="基于币安现货实时 K 线 WebSocket 的画线条件警报与签名 Webhook 推送系统，支持横线、动态斜线插值、收线确认、冷却去重与触发历史管理。" />
+    <meta property="og:title" content="线警 - 币安 K 线警报系统" />
+    <meta property="og:description" content="围绕自绘横线与趋势线设定条件警报，实时监听币安 K 线并通过 SHA-1 签名 Webhook 推送到外部系统。" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Public+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0B0E11] text-[#EAECEF] antialiased selection:bg-[#F0B90B]/30 selection:text-[#EAECEF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "线警 - 币安 K 线警报系统",
+  "description": "基于币安现货实时 K 线 WebSocket 的画线条件警报与签名 Webhook 推送系统，支持横线、动态斜线插值、收线确认、冷却去重与触发历史管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
